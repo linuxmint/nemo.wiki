@@ -4,3 +4,4 @@
 * Add zoom in/out to toolbar
 * Move location/breadcrumbs to second toolbar below main toolbar
 * Add option to show full path in title bar (example:   nemo  (/usr/share/nemo)   )
+* actions framework for easily adding context menu items
