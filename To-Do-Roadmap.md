@@ -6,3 +6,6 @@
 * <del>Add option to show full path in title bar (example:   nemo  (/usr/share/nemo)   )</del>
 * actions framework for easily adding context menu items
 * change how refresh works for context/menu actions - cache i/o-heavy checks (g_program_exists_in_path, etc...), by monitoring installed-changed.
+* open nemo as root, complaining of no /root/.config/nemo
+* right-click device->format
+* mintstick integration
