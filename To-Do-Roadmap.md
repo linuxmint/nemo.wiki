@@ -5,3 +5,4 @@
 * Move location/breadcrumbs to second toolbar below main toolbar
 * <del>Add option to show full path in title bar (example:   nemo  (/usr/share/nemo)   )</del>
 * actions framework for easily adding context menu items
+* change how refresh works for context/menu actions - cache i/o-heavy checks (g_program_exists_in_path, etc...), by monitoring installed-changed.
