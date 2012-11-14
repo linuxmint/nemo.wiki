@@ -9,3 +9,4 @@
 * <del>open nemo as root, complaining of no /root/.config/nemo</del>
 * right-click device->format
 * mintstick integration
+* show mountpoint (/dev/sda.. ) in sidebar tooltip
