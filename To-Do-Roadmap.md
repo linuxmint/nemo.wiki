@@ -1,5 +1,5 @@
 * Fix memory leaks, bugs (most stem from extensions system currently)
-* Add disk full indicator bar to sidebar for applicable entries
+* __pending__ Add disk full indicator bar to sidebar for applicable entries
 * __pending__ Make search bar only span results pane - see http://www.picfront.org/d/8ORd
 * __pending__ Add zoom in/out to toolbar
 * __pending__ Move location/breadcrumbs to second toolbar below main toolbar
