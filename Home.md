@@ -1,1 +1,1 @@
-[Nemo Actions reference](https://github.com/linuxmint/nemo/wiki/Nemo-Actions)
+[Nemo Actions](https://github.com/linuxmint/nemo/wiki/Nemo-Actions)
