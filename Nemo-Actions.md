@@ -33,7 +33,8 @@ nemo --quit
 # Then relaunch with debugging enabled
 NEMO_DEBUG=Actions nemo --debug
 ```
-> **Tip**: When debugging actions, it's usually a good idea to temporarily disable all but the action you're working with, to reduce the amount of logging output generated
+> [!TIP]
+> When debugging actions, it's usually a good idea to temporarily disable all but the action you're working with, to reduce the amount of logging output generated
 
 With debugging enabled, you should get output that looks something like this when testing your action:
 ```bash
