@@ -22,3 +22,16 @@ Files=.bash*;!.bashrc;
 Locations=.*;!.config;
 ```
 ---
+
+##### Tokens used in the Name, Comment and Exec fields:
+- `%U`: insert URI list of selection.
+- `%F`: insert path list of selection.
+- `%P`: insert path of parent (current) directory.
+- `%f`: insert display name of first selected file.
+- `%p`: insert display name of parent directory.
+- `%D`: insert device path of file (i.e. /dev/sdb1).
+- `%e`: insert display name of first selected file with the extension stripped.
+- `%%`: insert a literal percent sign, don't treat the next character as a token.
+- `%X`: insert the XID for the NemoWindow this action is being activated in.
+- `%N`: (deprecated) - same as `%f`.
+---
