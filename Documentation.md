@@ -61,7 +61,7 @@ Displays the action if all selected files have a mimetype included in this semic
 Comment=If you click this menu entry, %F will be acted upon!
 `
 
-**Icon-Name** (optional): The name of the icon to display in Nemo's context menu next to the action entry. This must be an icon that is part of the GtkIconTheme. Symbolic icons are supported.
+**Icon-Name** (optional): The name of the icon to display in Nemo's context menu next to the action entry. This can be an icon that is part of the GtkIconTheme, or an absolute path. Symbolic icons are supported.
 
 `
 Icon-Name=folder
