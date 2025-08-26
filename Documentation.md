@@ -178,4 +178,4 @@ These can be used in the *Name*, *Exec* and *Comment* fields:
 | `%X`  | XID for the NemoWindow this action is being activated in. | `39845898` |
 | `%N`  | Deprecated. Same as %f. | `cute_dog.png` |
 
-Note: Don't assume selected files live immediatelly below `%p`. This is because the user may have used    nemo's tree view, then clicked the tringle buttons to expand directories, and then selected files from    there.
+Note: Don't assume selected files live immediatelly below `%p`. This is because the user may have used nemo's tree view, then clicked the tringle buttons to expand directories, and then have selected files from there.
