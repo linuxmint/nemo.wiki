@@ -145,21 +145,6 @@ Locations=.*;!.config;
 - Allowed patterns are considered before forbidden ones. This allows behaviors such as:
   - Allow any dot-file except .config: `Locations=.*;!.config`
 
-
-##### Deprecated fields
-
-**Stock-Id** (optional): A Gtk Stock ID to use for the icon. Note that if both **Icon-Name** and **Stock-Id** are defined, **Stock-Id** takes priority.
-
-`
-Stock-Id=gtk-ok
-`
-
-**Active** (optional): Whether or not the action is visible to Nemo. This really is never necessary, as actions can be enabled/disabled in preferences.
-
-`
-Active=true
-`
-
 ---
 
 ##### Token replacement
@@ -179,3 +164,20 @@ These can be used in the *Name*, *Exec* and *Comment* fields:
 | `%N`  | Deprecated. Same as %f. | `cute_dog.png` |
 
 Note: Don't assume selected files live immediatelly below `%p`. This is because the user may have used nemo's tree view, then clicked the triangle buttons to expand directories, and then have selected files from there.
+
+---
+
+##### Deprecated fields
+
+**Stock-Id** (optional): A Gtk Stock ID to use for the icon. Note that if both **Icon-Name** and **Stock-Id** are defined, **Stock-Id** takes priority.
+
+`
+Stock-Id=gtk-ok
+`
+
+**Active** (optional): Whether or not the action is visible to Nemo. This really is never necessary, as actions can be enabled/disabled in preferences.
+
+`
+Active=true
+`
+
