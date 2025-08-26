@@ -162,15 +162,20 @@ Active=true
 
 ---
 
-##### Tokens used in the Name, Comment and Exec fields:
-- `%U`: insert URI list of selection.
-- `%F`: insert path list of selection.
-- `%P`: insert path of parent (current) directory. (This is not necessarily the directory the target file is at, because the action may have been triggered on a file accessed by expanding directories in the tree view)
-- `%f`: insert display name of first selected file.
-- `%p`: insert display name of parent directory.
-- `%D`: insert device path of file (i.e. /dev/sdb1).
-- `%e`: insert display name of first selected file with the extension stripped.
-- `%%`: insert a literal percent sign, don't treat the next character as a token.
-- `%X`: insert the XID for the NemoWindow this action is being activated in.
-- `%N`: (deprecated) - same as `%f`.
----
+##### Token replacement
+
+These can be used in the *Name*, *Exec* and *Comment* fields:
+| token | description | example replacement |
+| ----- | --- | ----------- |
+| `%U`  | Space-separated URIs of selected files. | `file:///home/bob/Documents/cute_dog.png` |
+| `%F`  | Space-separated absolute paths of selected files. | `/home/bob/Documents/cute_dog.png` |
+| `%P`  | Path of current directory. | `/home/bob/Documents` |
+| `%f`  | Display name of *first* selected file. | `cute_dog.png` |
+| `%p`  | Display name of current directory. | `Documents` |
+| `%D`  | Device path of selected file. | `/dev/sdb1` |
+| `%e`  | Same as %f, but with extension stripped. | `output_mono` |
+| `%%`  | Literal % sign. | `%` |
+| `%X`  | XID for the NemoWindow this action is being activated in. | `39845898` |
+| `%N`  | Deprecated. Same as %f. | `cute_dog.png` |
+
+Note: Don't assume selected files live immediatelly below `%p`. This is because the user may have used    nemo's tree view, then clicked the tringle buttons to expand directories, and then selected files from    there.
