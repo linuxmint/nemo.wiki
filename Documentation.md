@@ -165,7 +165,7 @@ Active=true
 ##### Tokens used in the Name, Comment and Exec fields:
 - `%U`: insert URI list of selection.
 - `%F`: insert path list of selection.
-- `%P`: insert path of parent (current) directory.
+- `%P`: insert path of parent (current) directory. (This is not necessarily the directory the target file is at, because the action may have been triggered on a file accessed by expanding directories in the tree view)
 - `%f`: insert display name of first selected file.
 - `%p`: insert display name of parent directory.
 - `%D`: insert device path of file (i.e. /dev/sdb1).
