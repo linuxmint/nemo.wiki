@@ -152,8 +152,8 @@ Locations=.*;!.config;
 These can be used in the *Name*, *Exec* and *Comment* fields:
 | token | description | example replacement |
 | ----- | --- | ----------- |
-| `%U`  | Space-separated URIs of selected files. | `file:///home/bob/Documents/cute_dog.png` |
-| `%F`  | Space-separated absolute paths of selected files. | `/home/bob/Documents/cute_dog.png` |
+| `%U`  | URIs of selected files. (Space-separated by default, customizable by setting `Separator`) | `file:///home/bob/Documents/cute_dog.png` |
+| `%F`  | Absolute paths of selected files. (Space-separated by default, customizable by setting `Separator`) | `/home/bob/Documents/cute_dog.png /home/bob/Documents/ugly_cat.png` |
 | `%P`  | Path of current directory. | `/home/bob/Documents` |
 | `%f`  | Display name of *first* selected file. | `cute_dog.png` |
 | `%p`  | Display name of current directory. | `Documents` |
